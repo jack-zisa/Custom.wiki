@@ -1,5 +1,11 @@
 Custom provides new tags to define blocks, items, entity types, enchantments, and biomes.
 
 ## Block Tags
-## Block Tags
-## Block Tags
+
+## Item Tags
+
+## Entity Type Tags
+
+## Enchantment Tags
+
+## Biome Tags
