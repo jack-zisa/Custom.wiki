@@ -9,7 +9,6 @@ Paintings are decorative blocks used for decoration. Yep.
 }
 ```
 ## Key
-
 **identifier:** used internally to define the painting.
 
 **width:** the width of the painting.
