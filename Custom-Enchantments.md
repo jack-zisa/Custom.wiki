@@ -24,7 +24,6 @@ Enchantments are applicable to certain items, such as weapons and armor, to prov
 ```
 
 ## Key
-
 **identifier:** used internally to define the enchantment.
 
 **rarity:** rarity of the enchantment.
