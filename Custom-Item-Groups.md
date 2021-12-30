@@ -1,4 +1,4 @@
-## Custom Item Groups
+## Example
 ```json
 {
   "identifier": "custom:test",
