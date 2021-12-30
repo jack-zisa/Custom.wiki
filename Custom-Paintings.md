@@ -6,7 +6,7 @@
   "height": 16
 }
 ```
-### Key
+## Key
 
 **Identifier:** used internally to define the painting among other paintings.
 
