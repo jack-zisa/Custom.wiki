@@ -46,6 +46,8 @@ Custom provides new tags to define blocks, items, entity types, enchantments, an
 
 **custom:unframeable** items in this tag cannot be placed in item frames
 
+**custom:lights_creeper_fuse** items in this tag can light creepers, subsequently causing them to explode
+
 ## Entity Type Tags
 **custom:berry_bush_immune** entity types in this tag don't take damage from berry bushes
 
@@ -62,7 +64,7 @@ Custom provides new tags to define blocks, items, entity types, enchantments, an
 **custom:zombies** entity types in this tag will convert villagers to zombie villagers when attacking
 
 ## Enchantment Tags
-**custom:treasure** enchantments in this tag are considered treasure enchantments
+**minecraft:treasure** enchantments in this tag are considered treasure enchantments
 
 ## Biome Tags
 coming soon
