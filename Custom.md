@@ -12,4 +12,4 @@ A mod that allows content creators to add their own Blocks, Items, Enchantments,
 
 [Custom Trades](https://github.com/creoii/Custom/wiki/Custom-Trades)
 
-Also check out the [Reference List](https://github.com/creoii/Custom/wiki/Custom/New-Tags) of new data tags which allow more customizability for your added blocks, items, and enchantments.
+Also check out the [Reference List](https://github.com/creoii/Custom/wiki/New-Tags) of new data tags which allow more customizability for your added blocks, items, and enchantments.
