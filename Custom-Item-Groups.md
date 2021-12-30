@@ -1,1 +1,11 @@
-Custom item groups
+## Custom Item Groups
+```json
+{
+  "identifier": "custom:test",
+  "icon": "minecraft:potato",
+  "has_scrollbar": false,
+  "render_name": false
+}
+```
+
+## Key
