@@ -1,7 +1,11 @@
 Custom provides new tags to define blocks, items, entity types, enchantments, and biomes.
 
 ## Block Tags
-**a**
+**custom:affected_by_gravity**
+**custom:affected_by_gravity**
+**custom:affected_by_gravity**
+**custom:affected_by_gravity**
+**custom:affected_by_gravity**
 
 ## Item Tags
 
