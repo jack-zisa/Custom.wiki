@@ -1,4 +1,4 @@
-## Custom Paintings
+## Example
 ```json
 {
   "identifier": "custom:test",
@@ -8,8 +8,8 @@
 ```
 ## Key
 
-**Identifier:** used internally to define the painting among other paintings.
+**identifier:** used internally to define the painting.
 
-**Width:** the width of the painting.
+**width:** the width of the painting.
 
-**Height:** the height of the painting.
+**height:** the height of the painting.
