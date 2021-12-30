@@ -1,3 +1,5 @@
+Item Groups are the tabs found in the creative inventory.
+
 ## Example
 ```json
 {
