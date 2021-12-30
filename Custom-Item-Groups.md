@@ -11,7 +11,6 @@ Item Groups are the tabs found in the creative inventory.
 ```
 
 ## Key
-
 **identifier:** used internally to define the item group.
 
 **icon:** the internal name of the item to display as the item group's icon.
