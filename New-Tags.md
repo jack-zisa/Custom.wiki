@@ -5,7 +5,7 @@ Custom provides new tags to define blocks, items, entity types, enchantments, an
 
 **custom:beacon_beam_ignored**
 
-**custom:blocks_vex**
+<span style="color:red">**custom:blocks_vex**</span>.
 
 **custom:boosts_enchantments**
 
