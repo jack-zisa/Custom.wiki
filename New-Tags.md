@@ -63,6 +63,8 @@ Custom provides new tags to define blocks, items, entity types, enchantments, an
 
 **custom:zombies** entity types in this tag will convert villagers to zombie villagers when attacking
 
+**custom:goat_unrammable** entity types in this tag will not be targeted by goats when they decide to ram
+
 ## Enchantment Tags
 **minecraft:treasure** enchantments in this tag are considered treasure enchantments
 
