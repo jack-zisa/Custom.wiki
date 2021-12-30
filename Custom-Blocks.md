@@ -1,1 +1,1 @@
-Custom blocks
+Blocks are the building blocks of Minecraft.
