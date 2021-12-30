@@ -1,4 +1,4 @@
-Custom paintings
+## Custom Paintings
 ```json
 {
   "identifier": "custom:test",
