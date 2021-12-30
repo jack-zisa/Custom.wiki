@@ -11,15 +11,39 @@ Custom provides new tags to define blocks, items, entity types, enchantments, an
 **custom:ravager_breakable**
 
 ## Item Tags
-****
-****
-****
-****
-****
-****
+**custom:bee_food**
+**custom:cactus_immune**
+**custom:chicken_food**
+**custom:cow_food**
+**custom:explosion_immune**
+**custom:fireproof**
+**custom:fox_holdable**
+**custom:glinted**
+**custom:hopper_immune**
+**custom:horse_food**
+**custom:llama_food**
+**custom:panda_food**
+**custom:pig_food**
+**custom:shears_sheep**
+**custom:sheep_food**
+**custom:shield_disablers**
+**custom:strider_food**
+**custom:turtle_food**
+**custom:unframeable**
 
 ## Entity Type Tags
+**custom:berry_bush_immune**
+**custom:cactus_immune**
+**custom:fiery**
+**custom:immovable_by_fluids**
+**custom:milkables**
+**custom:projectiles_pass_through**
+**custom:spiders**
+**custom:vehicles**
+**custom:zombies**
 
 ## Enchantment Tags
+**custom:cursed**
+**custom:treasure**
 
 ## Biome Tags
