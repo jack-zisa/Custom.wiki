@@ -14,7 +14,6 @@ Trades are offered by Villagers, who will buy one or two items in return for ano
 ```
 
 ## Key
-
 **identifier:** used internally to define the trade.
 
 **profession:** the villager profession that will offer the trade.
