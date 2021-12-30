@@ -1,3 +1,5 @@
+Paintings are decorative blocks used for decoration. Yep.
+
 ## Example
 ```json
 {
