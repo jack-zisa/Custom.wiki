@@ -52,6 +52,7 @@ Each event has a list of conditions to check and effects to run if successful.
 * player_level
 * has_power
 * in_tag
+* random_chance
 
 **Planned effects:**
 * change_state
