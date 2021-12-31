@@ -12,6 +12,24 @@ Each event has a list of conditions to check and effects to run if successful.
 * random_tick
 * entity_killed
 * item_despawn
+* block_update
+* entity_lands
+* entity_jumps
+* projectile_impacts
+* enter_dimension
+* enter_structure
+* join_world
+* critical_hit
+* pickup_item
+* craft_item
+* wake_up
+* attack_entity
+* throw_projectile
+* animals_breed
+* tame_animal
+* drop_item
+* powered
+* enter_vehicle
 
 **Planned conditions:**
 * has_enchantment
@@ -32,6 +50,8 @@ Each event has a list of conditions to check and effects to run if successful.
 * gamemode_matches
 * weather_matches
 * player_level
+* has_power
+* in_tag
 
 **Planned effects:**
 * change_state
@@ -49,3 +69,8 @@ Each event has a list of conditions to check and effects to run if successful.
 * enchant_item
 * set_block
 * teleport
+* heal
+* add_stat
+* power_block
+* add_velocity
+* knockback
