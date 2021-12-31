@@ -1,4 +1,4 @@
-An event system will be constructed allowing creators to add effects to blocks, items, enchantments, etc. Creators will also be able to check for conditions. The lists below were constructed off the top of my head. Many more events, conditions, and effects will be added.
+An event system will be constructed allowing creators to add functionality to blocks, items, enchantments, etc. Creators will also be able to check for conditions. The lists below were constructed off the top of my head. Many more events, conditions, and effects will be added.
 
 **Planned events:**
 * lightning_strike
