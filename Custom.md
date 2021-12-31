@@ -12,7 +12,9 @@ A mod that allows content creators to add their own Blocks, Items, Enchantments,
 
 [Custom Trades](https://github.com/creoii/Custom/wiki/Custom-Trades)
 
-Also check out the [Reference List](https://github.com/creoii/Custom/wiki/New-Tags) of new data tags which allow more customizability for your added blocks, items, and enchantments.
+Check out the [Reference List](https://github.com/creoii/Custom/wiki/New-Tags) of new data tags which allow more customizability for your added blocks, items, and enchantments.
+
+Take a look at the [Event System](https://github.com/creoii/Custom/wiki/Event-System) to add functionality to your blocks, item, enchantments, and more!
 
 **Planned Features:**
 * Custom Commands
@@ -22,6 +24,10 @@ Also check out the [Reference List](https://github.com/creoii/Custom/wiki/New-Ta
 * Custom Particles
 * Custom Villager Professions
 * Custom Fluids
+* Custom Villager Types
+* Custom Containers
+* Custom Recipes
+* Custom Workbenches
+* Custom Entities
 * More New Tags
-* Event System
 * Global Events, Conditions, and Effects
