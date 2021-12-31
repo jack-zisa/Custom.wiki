@@ -15,13 +15,13 @@ A mod that allows content creators to add their own Blocks, Items, Enchantments,
 Also check out the [Reference List](https://github.com/creoii/Custom/wiki/New-Tags) of new data tags which allow more customizability for your added blocks, items, and enchantments.
 
 ## Planned Features
-Custom Commands
-Custom Status Effects
-Custom Potions
-Custom Sounds
-Custom Particles
-Custom Villager Professions
-Custom Fluids
-More New Tags
-Event System
-Global Events, Conditions, and Effects
+* Custom Commands
+* Custom Status Effects
+* Custom Potions
+* Custom Sounds
+* Custom Particles
+* Custom Villager Professions
+* Custom Fluids
+* More New Tags
+* Event System
+* Global Events, Conditions, and Effects
