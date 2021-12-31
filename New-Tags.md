@@ -66,7 +66,7 @@ Custom provides new tags to define blocks, items, entity types, enchantments, an
 **custom:goat_unrammable** entity types in this tag will not be targeted by goats when they decide to ram
 
 ## Enchantment Tags
-**minecraft:treasure** enchantments in this tag are considered treasure enchantments
+coming soon
 
 ## Biome Tags
 coming soon
