@@ -14,7 +14,7 @@ A mod that allows content creators to add their own Blocks, Items, Enchantments,
 
 Also check out the [Reference List](https://github.com/creoii/Custom/wiki/New-Tags) of new data tags which allow more customizability for your added blocks, items, and enchantments.
 
-## Planned Features
+**Planned Features:**
 * Custom Commands
 * Custom Status Effects
 * Custom Potions
