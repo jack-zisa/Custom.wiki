@@ -2,17 +2,19 @@
 
 **To get the most out of this mod you will need to use datapacks and resource packs alongside it.**
 
-[Custom Blocks](https://github.com/creoii/Custom/wiki/Custom-Blocks)
+List of documentation for custom objects:
 
-[Custom Enchantments](https://github.com/creoii/Custom/wiki/Custom-Enchantments)
+* [Custom Blocks](https://github.com/creoii/Custom/wiki/Custom-Blocks)
 
-[Custom Items](https://github.com/creoii/Custom/wiki/Custom-Items)
+* [Custom Enchantments](https://github.com/creoii/Custom/wiki/Custom-Enchantments)
 
-[Custom Item Groups](https://github.com/creoii/Custom/wiki/Custom-Item-Groups)
+* [Custom Items](https://github.com/creoii/Custom/wiki/Custom-Items)
 
-[Custom Paintings](https://github.com/creoii/Custom/wiki/Custom-Paintings)
+* [Custom Item Groups](https://github.com/creoii/Custom/wiki/Custom-Item-Groups)
 
-[Custom Trades](https://github.com/creoii/Custom/wiki/Custom-Trades)
+* [Custom Paintings](https://github.com/creoii/Custom/wiki/Custom-Paintings)
+
+* [Custom Trades](https://github.com/creoii/Custom/wiki/Custom-Trades)
 
 Check out the [Reference List](https://github.com/creoii/Custom/wiki/New-Tags) of new data tags which allow more customizability for your added blocks, items, and enchantments.
 
