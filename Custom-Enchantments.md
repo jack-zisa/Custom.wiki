@@ -1,3 +1,5 @@
+[Home](https://github.com/creoii/Custom/wiki)
+
 Enchantments are applicable to certain items, such as weapons and armor, to provide extra power.
 
 ## Example
