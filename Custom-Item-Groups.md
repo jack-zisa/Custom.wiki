@@ -1,3 +1,5 @@
+[Home](https://github.com/creoii/Custom/wiki)
+
 Item Groups are the tabs found in the creative inventory.
 
 ## Example
