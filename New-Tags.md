@@ -1,3 +1,5 @@
+[Home](https://github.com/creoii/Custom/wiki)
+
 Custom provides new tags to define blocks, items, entity types, enchantments, and biomes.
 
 ## Block Tags
