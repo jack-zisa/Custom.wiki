@@ -1,3 +1,5 @@
+[Home](https://github.com/creoii/Custom/wiki)
+
 Trades are offered by Villagers, who will buy one or two items in return for another.
 
 ## Example
