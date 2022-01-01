@@ -1,35 +1,44 @@
 An event system is implemented, allowing creators to add functionality to their custom blocks, items, enchantments, etc.
 
-Each event has a list of conditions to check and effects to run if successful.
+Each event has a list of conditions to check and effects to run if successful. Some events, conditions, and effects will not work on certain custom objects.
 
 ## Events:
-**:**
+**none:** no event
 
-**:**
+**right_click:** fired when a player right clicks the block
 
-**:**
+**left_click:** fired when a player left clicks the block
 
-**:**
+**stepped_on:** fired when a living entity steps on the block
 
-**:**
+**projectile_hit:** fired when a projectile hits the block
 
-**:**
+**place_block:** fired when the block is placed
 
-**:**
+**break_block:** fired when the block is broken
 
-**:**
+**target_damaged:** fired when the target is damaged
 
-**:**
+**user_damaged:** fired when the user is damaged
 
-**:**
+**entity_lands:** fired when a living entity lands on the block
+
+**entity_collision:** fired when a living entity collides with the block
+
+**neighbor_update:** fired when a neighbor update is called on the block
+
 ## Conditions:
-**holding_item:**
+**none:** no conditions
 
-**in_tag:**
+**holding_item:** passes if the held item matches the condition item
+
+**in_tag:** wip explanation. i need to organize this page better.
 
 ## Effects:
-**drop_item:**
+**none:** no effect
 
-**spawn_entity:**
+**drop_item:** drops an item
 
-**heal:**
+**spawn_entity:** spawns an entity
+
+**heal:** heals the user or target
