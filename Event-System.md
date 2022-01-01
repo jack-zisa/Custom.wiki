@@ -34,6 +34,8 @@ Each event has a list of conditions to check and effects to run if successful. S
 
 **in_tag:** wip explanation. i need to organize this page better.
 
+**random_chance:** passes if the randomly chosen number is less than the chance.
+
 ## Effects:
 **none:** no effect
 
