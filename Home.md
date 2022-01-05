@@ -22,13 +22,10 @@ Take a look at the [Event System](https://github.com/creoii/Custom/wiki/Event-Sy
 
 **Planned Features:**
 * Custom Commands
-* Custom Status Effects
 * Custom Potions
 * Custom Sounds
 * Custom Particles
-* Custom Villager Professions
 * Custom Fluids
-* Custom Villager Types
 * Custom Containers
 * Custom Recipes
 * Custom Workbenches
