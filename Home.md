@@ -1,6 +1,6 @@
 **Custom** is a mod that allows content creators to add their own Blocks, Items, Enchantments, Paintings, Item Groups, and Trades via .json files. This mod does not reimplement creator tools that vanilla already provides. Texturing blocks, creating custom dimensions and world features, and adding recipes and tags are all created the same way they have always been. 
 
-**To get the most out of this mod, use datapacks and resource packs alongside it.**
+**To get the most out of this mod, use data and resource packs alongside it.**
 
 List of documentation for custom objects:
 
