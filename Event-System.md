@@ -38,7 +38,7 @@ Each event has a list of conditions to check and effects to run if successful. S
 
 **holding_item:** passes if the held item matches the condition item
 
-**in_tag:** wip explanation. i need to organize this page better.
+**in_tag:** passes if the object is in the given tag
 
 **random_chance:** passes if the randomly chosen number is less than the chance.
 
