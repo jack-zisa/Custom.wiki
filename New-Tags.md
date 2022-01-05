@@ -1,6 +1,6 @@
 [Home](https://github.com/creoii/Custom/wiki)
 
-Custom provides new tags to define blocks, items, entity types, enchantments, and biomes.
+Custom provides new tags to define blocks, items, and entity types.
 
 ## Block Tags
 **custom:affected_by_gravity** blocks in this tag will fall with an air block underneath like sand or gravel
@@ -66,9 +66,3 @@ Custom provides new tags to define blocks, items, entity types, enchantments, an
 **custom:zombies** entity types in this tag will convert villagers to zombie villagers when attacking
 
 **custom:goat_unrammable** entity types in this tag will not be targeted by goats when they decide to ram
-
-## Enchantment Tags
-coming soon
-
-## Biome Tags
-coming soon
