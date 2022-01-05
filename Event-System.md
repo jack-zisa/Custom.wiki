@@ -42,7 +42,7 @@ Each event has a list of conditions to check and effects to run if successful. S
 
 **random_chance:** passes if the randomly chosen number is less than the chance.
 
-**biome_matches:**
+**biome_matches:** passes if the object is in the biome, also checking for biome categories and precipitation
 
 **difficulty_matches:**
 
