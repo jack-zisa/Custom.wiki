@@ -29,6 +29,10 @@ Each event has a list of conditions to check and effects to run if successful. S
 
 **neighbor_update:** fired when a neighbor update is called on the block
 
+**crafted:** fired when an item is crafted
+
+**random_tick:** fired every random tick
+
 ## Conditions:
 **none:** no conditions
 
@@ -38,6 +42,26 @@ Each event has a list of conditions to check and effects to run if successful. S
 
 **random_chance:** passes if the randomly chosen number is less than the chance.
 
+**biome_matches:**
+
+**difficulty_matches:**
+
+**entity_sneaking:**
+
+**entity_sprinting:**
+
+**has_enchantment:**
+
+**has_status_effect:**
+
+**player_level_within:**
+
+**time_within:**
+
+**weather_matches:**
+
+**within_y:**
+
 ## Effects:
 **none:** no effect
 
@@ -46,3 +70,7 @@ Each event has a list of conditions to check and effects to run if successful. S
 **spawn_entity:** spawns an entity
 
 **heal:** heals the user or target
+
+**add_velocity:**
+
+**destroy:**
