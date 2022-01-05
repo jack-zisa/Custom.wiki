@@ -14,7 +14,13 @@ List of documentation for custom objects:
 
 * [Custom Paintings](https://github.com/creoii/Custom/wiki/Custom-Paintings)
 
-* [Custom Trades](https://github.com/creoii/Custom/wiki/Custom-Trades)
+* [Custom Status Effects](https://github.com/creoii/Custom/wiki/Custom-Status-Effects)
+
+* [Custom Villager Professions](https://github.com/creoii/Custom/wiki/Custom-Villager-Professions)
+
+* [Custom Villager Trades](https://github.com/creoii/Custom/wiki/Custom-Villager-Trades)
+
+* [Custom Villager Types](https://github.com/creoii/Custom/wiki/Custom-Villager-Types)
 
 Check out the [Reference List](https://github.com/creoii/Custom/wiki/New-Tags) of new data tags which allow more customizability for your added blocks, items, and enchantments.
 
