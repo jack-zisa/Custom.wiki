@@ -1,0 +1,1 @@
+Status effects are temporary or instant effects on entities.
