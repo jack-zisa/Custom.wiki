@@ -44,23 +44,25 @@ Each event has a list of conditions to check and effects to run if successful. S
 
 **biome_matches:** passes if the object is in the biome, also checking for biome categories and precipitation
 
-**difficulty_matches:**
+**difficulty_matches:** passes if the world difficulty matches the checked difficulty
 
-**entity_sneaking:**
+**entity_sneaking:** passes if the given entity is sneaking
 
-**entity_sprinting:**
+**entity_sprinting:** passes if the given entity is sprinting
 
-**has_enchantment:**
+**entity_swimming:** passes if the given entity is swimming
 
-**has_status_effect:**
+**has_enchantment:** passes if the given equipment slot has the given enchantment
 
-**player_level_within:**
+**has_status_effect:** passes if the entity has the given status effect
 
-**time_within:**
+**player_level_within:** passes if the players level is within the level range
 
-**weather_matches:**
+**time_within:** passes if the world time is within the time range
 
-**within_y:**
+**weather_matches:** passes if the current weather matches the given weather
+
+**within_y:** passes if the entity is within the y-level range
 
 ## Effects:
 **none:** no effect
@@ -71,6 +73,6 @@ Each event has a list of conditions to check and effects to run if successful. S
 
 **heal:** heals the user or target
 
-**add_velocity:**
+**add_velocity:** adds velocity to the entity
 
-**destroy:**
+**destroy:** breaks a block, kills an entity, removes an item
