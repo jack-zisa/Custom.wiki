@@ -46,6 +46,8 @@ Each event has a list of conditions to check and effects to run if successful. S
 
 **difficulty_matches:** passes if the world difficulty matches the checked difficulty
 
+**gamemode_matches:** passes if the entity is a player and their gamemode matches the checked gamemode
+
 **entity_sneaking:** passes if the given entity is sneaking
 
 **entity_sprinting:** passes if the given entity is sprinting
@@ -63,6 +65,8 @@ Each event has a list of conditions to check and effects to run if successful. S
 **weather_matches:** passes if the current weather matches the given weather
 
 **within_y:** passes if the entity is within the y-level range
+
+**composite:** passes if both input conditions return true
 
 ## Effects:
 **none:** no effect
