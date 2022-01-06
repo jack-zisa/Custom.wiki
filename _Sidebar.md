@@ -12,9 +12,9 @@
  * [**Custom Villager Types**](https://github.com/creoii/Custom/wiki/Custom-Villager-Types)
 
 **Event System**
- * Events
- * Conditions
- * Effects
+ * [**Events**](https://github.com/creoii/Custom/wiki/Events)
+ * [**Conditions**](https://github.com/creoii/Custom/wiki/Event-Conditions)
+ * [**Effects**](https://github.com/creoii/Custom/wiki/Event-Effects)
  * [**Global Events**](https://github.com/creoii/Custom/wiki/Global-Events)
 
 [**Tag List**](https://github.com/creoii/Custom/wiki/New-Tags)
