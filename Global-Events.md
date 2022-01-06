@@ -1,3 +1,5 @@
+[Home](https://github.com/creoii/Custom/wiki)
+
 Global events are run every world tick (20 times/second).
 
 ## Example
