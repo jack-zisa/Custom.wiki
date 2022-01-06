@@ -4,6 +4,29 @@ The event system allows creators to add functionality to their custom blocks, it
 
 Each event has a list of conditions to check and effects to run if successful. Some events, conditions, and effects will not work on certain custom objects. Take a look at [Global Events](https://github.com/creoii/Custom/wiki/Global-Events) as well!
 
+## Example
+```json
+  "events": [
+    {
+      "type": "right_click",
+      "action_result": "success",
+      "swing_hand": true,
+      "conditions": [
+        {
+          "type": "holding_item",
+          "item": "minecraft:stick"
+        }
+      ],
+      "effects": [
+        {
+          "type": "spawn_entity",
+          "entity_type": "minecraft:evoker"
+        }
+      ]
+    }
+  ]
+```
+
 ## Events:
 **none:** no event
 
