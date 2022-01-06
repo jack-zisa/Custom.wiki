@@ -5,6 +5,8 @@ The event system allows creators to add functionality to their custom blocks, it
 Each event has a list of conditions to check and effects to run if successful. Some events, conditions, and effects will not work on certain custom objects. Take a look at [Global Events](https://github.com/creoii/Custom/wiki/Global-Events) as well!
 
 ## Example
+The **events** array is currently applicable to custom blocks, items, enchantments, and status effects.
+
 ```json
 "events": [
   {
