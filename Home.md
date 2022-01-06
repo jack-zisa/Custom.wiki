@@ -17,3 +17,5 @@ Take a look at the [Event System](https://github.com/creoii/Custom/wiki/Event-Sy
 * More Tags
 * More Events, Conditions, and Effects
 * Built-in World Features and Placers (for world gen)
+* Shadowing Method Variables (for events)
+* Mathematical Function System (for events)
