@@ -2,26 +2,6 @@
 
 **To get the most out of this mod, use data and resource packs alongside it.**
 
-List of documentation for custom objects:
-
-* [Custom Blocks](https://github.com/creoii/Custom/wiki/Custom-Blocks)
-
-* [Custom Enchantments](https://github.com/creoii/Custom/wiki/Custom-Enchantments)
-
-* [Custom Items](https://github.com/creoii/Custom/wiki/Custom-Items)
-
-* [Custom Item Groups](https://github.com/creoii/Custom/wiki/Custom-Item-Groups)
-
-* [Custom Paintings](https://github.com/creoii/Custom/wiki/Custom-Paintings)
-
-* [Custom Status Effects](https://github.com/creoii/Custom/wiki/Custom-Status-Effects)
-
-* [Custom Villager Professions](https://github.com/creoii/Custom/wiki/Custom-Villager-Professions)
-
-* [Custom Villager Trades](https://github.com/creoii/Custom/wiki/Custom-Villager-Trades)
-
-* [Custom Villager Types](https://github.com/creoii/Custom/wiki/Custom-Villager-Types)
-
 Check out the [Reference List](https://github.com/creoii/Custom/wiki/New-Tags) of new data tags which allow more customizability for your added blocks, items, and enchantments.
 
 Take a look at the [Event System](https://github.com/creoii/Custom/wiki/Event-System) to add functionality to your blocks, item, enchantments, and more!
