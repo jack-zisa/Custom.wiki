@@ -30,6 +30,8 @@ The **events** array is currently applicable to custom blocks, items, enchantmen
 ```
 
 ## Events:
+Go to the [Events](https://github.com/creoii/Custom/wiki/Events) page for more information.
+
 **none:** no event
 
 **right_click:** fired when a player right clicks the block
@@ -59,6 +61,8 @@ The **events** array is currently applicable to custom blocks, items, enchantmen
 **random_tick:** fired every random tick
 
 ## Conditions:
+Go to the [Event Conditions](https://github.com/creoii/Custom/wiki/Event-Conditions) page for more information.
+
 **none:** no conditions
 
 **holding_item:** passes if the held item matches the condition item
@@ -94,6 +98,8 @@ The **events** array is currently applicable to custom blocks, items, enchantmen
 **composite:** passes if both input conditions return true
 
 ## Effects:
+Go to the [Event Effects](https://github.com/creoii/Custom/wiki/Event-Effects) page for more information.
+
 **none:** no effect
 
 **drop_item:** drops an item
