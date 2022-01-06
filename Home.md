@@ -37,5 +37,5 @@ Take a look at the [Event System](https://github.com/creoii/Custom/wiki/Event-Sy
 * Custom Workbenches
 * Custom Entities
 * More Tags
-* More events, conditions, and effects
+* More Events, Conditions, and Effects
 * Built-in World Features and Placers (for world gen)
