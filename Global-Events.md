@@ -15,6 +15,10 @@ Global events are run every world tick (20 times/second).
     {
       "type": "send_message",
       "text": "TEST GLOBAL EVENT",
+      "formatting": [
+        "red",
+        "obfuscated"
+      ],
       "action_bar": false
     }
   ]
