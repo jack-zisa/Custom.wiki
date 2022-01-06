@@ -16,3 +16,5 @@
  * Conditions
  * Effects
  * [Global Events](https://github.com/creoii/Custom/wiki/Global-Events)
+
+[Tag List](https://github.com/creoii/Custom/wiki/New-Tags)
