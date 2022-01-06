@@ -1,1 +1,1 @@
-# Sidebar
+[Home](https://github.com/creoii/Custom/wiki)
