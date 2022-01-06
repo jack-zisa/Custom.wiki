@@ -6,25 +6,25 @@ Each event has a list of conditions to check and effects to run if successful. S
 
 ## Example
 ```json
-  "events": [
-    {
-      "type": "right_click",
-      "action_result": "success",
-      "swing_hand": true,
-      "conditions": [
-        {
-          "type": "holding_item",
-          "item": "minecraft:stick"
-        }
-      ],
-      "effects": [
-        {
-          "type": "spawn_entity",
-          "entity_type": "minecraft:evoker"
-        }
-      ]
-    }
-  ]
+"events": [
+  {
+    "type": "right_click",
+    "action_result": "success",
+    "swing_hand": true,
+    "conditions": [
+      {
+        "type": "holding_item",
+        "item": "minecraft:stick"
+      }
+    ],
+    "effects": [
+      {
+        "type": "spawn_entity",
+        "entity_type": "minecraft:evoker"
+      }
+    ]
+  }
+]
 ```
 
 ## Events:
