@@ -1,4 +1,4 @@
-Number Providers.
+Number Providers give access to number data from Worlds, Blocks, Items, Entities, Enchantments, and Status Effects.
 
 ## World Types
 **time**
