@@ -1,7 +1,7 @@
 [**Home**](https://github.com/creoii/Custom/wiki)
 
 **Custom Objects**
- * [![Barrel](https://cdn.discordapp.com/emojis/930244172861022208.png)**Custom Blocks**](https://github.com/creoii/Custom/wiki/Custom-Blocks)
+ * [![Barrel](https://cdn.discordapp.com/emojis/930244172861022208.png?size=10)**Custom Blocks**](https://github.com/creoii/Custom/wiki/Custom-Blocks)
  * [**Custom Items**](https://github.com/creoii/Custom/wiki/Custom-Items)
  * [**Custom Item Groups**](https://github.com/creoii/Custom/wiki/Custom-Item-Groups)
  * [**Custom Enchantments**](https://github.com/creoii/Custom/wiki/Custom-Enchantments)
