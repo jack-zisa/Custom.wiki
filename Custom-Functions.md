@@ -9,7 +9,7 @@ Custom Functions
 ## Language
 **Algebra**
 /
-*
+\*
 +
 -
 %
