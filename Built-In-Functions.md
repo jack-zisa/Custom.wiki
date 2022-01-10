@@ -20,3 +20,4 @@ Built-In Functions
   }
 ]
 ```
+The above use of the function system divides the current world time by 1000 and returns it to the effect, causing (time/1000) evokers to spawn.
