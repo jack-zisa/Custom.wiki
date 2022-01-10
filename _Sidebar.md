@@ -17,4 +17,8 @@
  * [**Effects**](https://github.com/creoii/Custom/wiki/Event-Effects)
  * [**Global Events**](https://github.com/creoii/Custom/wiki/Global-Events)
 
+**Function System**
+ * [**Built-In Functions**](https://github.com/creoii/Custom/wiki/Built-In-Functions)
+ * [**Custom Functions**](https://github.com/creoii/Custom/wiki/Custom-Functions)
+
 [**Tag List**](https://github.com/creoii/Custom/wiki/New-Tags)
