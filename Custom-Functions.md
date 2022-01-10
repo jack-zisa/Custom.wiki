@@ -1,1 +1,6 @@
 Custom Functions
+
+## Example
+```json
+
+```
