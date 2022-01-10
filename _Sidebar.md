@@ -1,15 +1,15 @@
 [**Home**](https://github.com/creoii/Custom/wiki)
 
 **Custom Objects**
- * [![Barrel](https://cdn.discordapp.com/emojis/930244172861022208.png?size=15) **Custom Blocks**](https://github.com/creoii/Custom/wiki/Custom-Blocks)
- * [**Custom Items**](https://github.com/creoii/Custom/wiki/Custom-Items)
- * [**Custom Item Groups**](https://github.com/creoii/Custom/wiki/Custom-Item-Groups)
- * [**Custom Enchantments**](https://github.com/creoii/Custom/wiki/Custom-Enchantments)
+ * [![Dirt](https://cdn.discordapp.com/emojis/930242549208215562.png?size=20) **Custom Blocks**](https://github.com/creoii/Custom/wiki/Custom-Blocks)
+ * [![Stick](https://cdn.discordapp.com/emojis/930244942549377025.png?size=20) **Custom Items**](https://github.com/creoii/Custom/wiki/Custom-Items)
+ * [![Barrel](https://cdn.discordapp.com/emojis/930244172861022208.png?size=20) **Custom Item Groups**](https://github.com/creoii/Custom/wiki/Custom-Item-Groups)
+ * [![Enchantment Table](https://cdn.discordapp.com/emojis/930243315054555196.png?size=20) **Custom Enchantments**](https://github.com/creoii/Custom/wiki/Custom-Enchantments)
  * [**Custom Status Effects**](https://github.com/creoii/Custom/wiki/Custom-Status-Effects)
  * [**Custom Paintings**](https://github.com/creoii/Custom/wiki/Custom-Paintings)
  * [**Custom Villager Trades**](https://github.com/creoii/Custom/wiki/Custom-Villager-Trades)
  * [**Custom Villager Professions**](https://github.com/creoii/Custom/wiki/Custom-Villager-Professions)
- * [**Custom Villager Types**](https://github.com/creoii/Custom/wiki/Custom-Villager-Types)
+ * [![Villager](https://cdn.discordapp.com/emojis/930243114235465728.png?size=20) **Custom Villager Types**](https://github.com/creoii/Custom/wiki/Custom-Villager-Types)
 
 **Event System**
  * [**Events**](https://github.com/creoii/Custom/wiki/Events)
