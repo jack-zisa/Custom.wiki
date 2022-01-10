@@ -8,11 +8,11 @@ Built-In Functions
     "entity_type": "minecraft:evoker",
     "count": {
       "type": "divide",
-      "function1": {
+      "first": {
         "type": "world",
         "value": "time"
       },
-      "function2": {
+      "second": {
         "type": "constant",
         "value": 1000
       }
