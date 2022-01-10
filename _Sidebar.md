@@ -1,7 +1,7 @@
 [**Home**](https://github.com/creoii/Custom/wiki)
 
 **Custom Objects**
- * [**Custom Blocks**](https://github.com/creoii/Custom/wiki/Custom-Blocks)
+ * [[![grassblock](https://emoji.gg/assets/emoji/grassblock.png)](https://emoji.gg/emoji/grassblock)**Custom Blocks**](https://github.com/creoii/Custom/wiki/Custom-Blocks)
  * [**Custom Items**](https://github.com/creoii/Custom/wiki/Custom-Items)
  * [**Custom Item Groups**](https://github.com/creoii/Custom/wiki/Custom-Item-Groups)
  * [**Custom Enchantments**](https://github.com/creoii/Custom/wiki/Custom-Enchantments)
