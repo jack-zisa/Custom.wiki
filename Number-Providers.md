@@ -1,5 +1,3 @@
 Number Providers.
 
-## Types
- * **world**
- * **constant**
+## World Types
