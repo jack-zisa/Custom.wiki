@@ -6,35 +6,50 @@ Custom Functions
 }
 ```
 
-## Language
-**Algebra**
+## Algebra
 \/
+
 \*
+
 \+
+
 \-
+
 \%
+
 \!
+
 \^
+
 \'
 
-**Ordering**
+## Ordering
 \||
+
 \()
 
-**Comparison**
+## Comparison
 \&
+
 \|
+
 \!=
+
 \=
+
 \~
+
 \=>
+
 \<
+
 \>
+
 \<=
+
 \>=
 
-**Constants**
-
+## Constants
 PI
 
 E
