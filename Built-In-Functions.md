@@ -27,7 +27,5 @@ The above use of the function system divides the current world time by 1000 and 
  * **subtract**: takes two arguments, subtracting the second from the first.
  * **multiply**: takes two arguments, multiplying the first by the second.
  * **divide**: takes two arguments, dividing the first by the second.
-
-
  * **abs**: takes one argument, returning its absolute value.
  * **sqrt**: takes one argument, returning its square root.
