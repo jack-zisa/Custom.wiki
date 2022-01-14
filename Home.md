@@ -14,6 +14,7 @@ Take a look at the [Event System](https://github.com/creoii/Custom/wiki/Event-Sy
 * Custom Recipes
 * Custom Workbenches
 * Custom Entities
+* Custom Keybindings
 * More Tags
 * More Events, Conditions, and Effects
 * Built-in World Features and Placers (for world gen)
