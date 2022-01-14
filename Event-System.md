@@ -97,6 +97,8 @@ Go to the [Event Conditions](https://github.com/creoii/Custom/wiki/Event-Conditi
 
 **composite:** passes if both input conditions return true
 
+**keybinding_pressed:** passes if the keybinding is currently pressed
+
 ## Effects:
 Go to the [Event Effects](https://github.com/creoii/Custom/wiki/Event-Effects) page for more information.
 
