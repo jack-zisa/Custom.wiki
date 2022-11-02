@@ -18,8 +18,8 @@
  * [**Global Events**](https://github.com/creoii/Custom/wiki/Global-Events)
 
 **Function System**
- * [**Built-In Functions**](https://github.com/creoii/Custom/wiki/Built-In-Functions)
- * [**Number Providers**](https://github.com/creoii/Custom/wiki/Number-Providers)
- * [**Custom Functions**](https://github.com/creoii/Custom/wiki/Custom-Functions)
+ * [**~~Built-In Functions~~**](https://github.com/creoii/Custom/wiki/Built-In-Functions)
+ * [**~~Number Providers~~**](https://github.com/creoii/Custom/wiki/Number-Providers)
+ * [**~~Custom Functions~~**](https://github.com/creoii/Custom/wiki/Custom-Functions)
 
 [**Tag List**](https://github.com/creoii/Custom/wiki/New-Tags)
