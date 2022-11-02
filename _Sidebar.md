@@ -22,4 +22,16 @@
  * [**~~Number Providers~~**](https://github.com/creoii/Custom/wiki/Number-Providers)
  * [**~~Custom Functions~~**](https://github.com/creoii/Custom/wiki/Custom-Functions)
 
-[**Tag List**](https://github.com/creoii/Custom/wiki/New-Tags)
+**References**
+ * [**Tag List**](https://github.com/creoii/Custom/wiki/New-Tags)
+ * [**Block Ids**](https://github.com/creoii/Custom/wiki)
+ * [**Item Ids**](https://github.com/creoii/Custom/wiki)
+ * [**Enchantment Ids**](https://github.com/creoii/Custom/wiki)
+ * [**Status Effect Ids**](https://github.com/creoii/Custom/wiki)
+ * [**Configured Feature Ids**](https://github.com/creoii/Custom/wiki)
+ * [**Structure Ids**](https://github.com/creoii/Custom/wiki)
+ * [**Entity Ids**](https://github.com/creoii/Custom/wiki)
+ * [**Painting Ids**](https://github.com/creoii/Custom/wiki)
+ * [**Sound Event Ids**](https://github.com/creoii/Custom/wiki)
+ * [**Particle Ids**](https://github.com/creoii/Custom/wiki)
+ * [**Game Event Ids**](https://github.com/creoii/Custom/wiki)
