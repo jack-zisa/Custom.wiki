@@ -56,9 +56,19 @@ Go to the [Events](https://github.com/creoii/Custom/wiki/Events) page for more i
 
 **neighbor_update:** fired when a neighbor update is called on the block
 
+**stopped_using:** fired when an item has stopped being used
+
 **crafted:** fired when an item is crafted
 
+**item_despawn:** fired when an item entity despawns
+
 **random_tick:** fired every random tick
+
+**status_effect_apply:** fired when a status effect is applied
+
+**status_effect_update:** fired when a status effect is updated
+
+**status_effect_remove:** fired when a status effect is removed
 
 ## Conditions:
 Go to the [Event Conditions](https://github.com/creoii/Custom/wiki/Event-Conditions) page for more information.
@@ -71,7 +81,7 @@ Go to the [Event Conditions](https://github.com/creoii/Custom/wiki/Event-Conditi
 
 **random_chance:** passes if the randomly chosen number is less than the chance.
 
-**biome_matches:** passes if the object is in the biome, also checking for biome categories and precipitation
+**biome_matches:** passes if the object is in the biome, also checking for precipitation
 
 **difficulty_matches:** passes if the world difficulty matches the checked difficulty
 
@@ -83,11 +93,17 @@ Go to the [Event Conditions](https://github.com/creoii/Custom/wiki/Event-Conditi
 
 **entity_swimming:** passes if the given entity is swimming
 
+**entity_jumping:** passes if the given entity is jumping
+
+**entity_crawling:** passes if the given entity is crawling
+
 **has_enchantment:** passes if the given equipment slot has the given enchantment
 
 **has_status_effect:** passes if the entity has the given status effect
 
 **player_level_within:** passes if the players level is within the level range
+
+**light_level_within:** passes if the light level is within the level range
 
 **time_within:** passes if the world time is within the time range
 
@@ -98,6 +114,10 @@ Go to the [Event Conditions](https://github.com/creoii/Custom/wiki/Event-Conditi
 **composite:** passes if both input conditions return true
 
 **keybinding_pressed:** passes if the keybinding is currently pressed
+
+**invert:** inverts the given condition
+
+**composite:** compares the two given conditions to provide an output
 
 ## Effects:
 Go to the [Event Effects](https://github.com/creoii/Custom/wiki/Event-Effects) page for more information.
@@ -112,4 +132,22 @@ Go to the [Event Effects](https://github.com/creoii/Custom/wiki/Event-Effects) p
 
 **add_velocity:** adds velocity to the entity
 
+**apply_status_effect:** applies a status effect to the entity or target
+
+**emit_game_event:** emits a game event
+
 **destroy:** breaks a block, kills an entity, removes an item
+
+**give_experience:** adds experience to the entity or target
+
+**run_function:** runs a .mcfunction file
+
+**set_on_fire:** sets the entity or target on fire
+
+**set_spawnpoint:** sets the entity or targets spawnpoint
+
+**weighted_list:** provides a weighted list of events, picking a random one
+
+**generate_feature:** generates the specified configured feature
+
+**generate_structure:** generates the specified structure
