@@ -151,3 +151,13 @@ Go to the [Event Effects](https://github.com/creoii/Custom/wiki/Event-Effects) p
 **generate_feature:** generates the specified configured feature
 
 **generate_structure:** generates the specified structure
+
+**increment_stat:** generates the specified structure
+
+**play_sound:** generates the specified structure
+
+**spawn_particle:** generates the specified structure
+
+**enchant_item:** generates the specified structure
+
+**complete_advancement:** generates the specified structure
