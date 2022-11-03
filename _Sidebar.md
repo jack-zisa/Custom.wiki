@@ -10,6 +10,10 @@
  * [**Custom Villager Trades**](https://github.com/creoii/Custom/wiki/Custom-Villager-Trades)
  * [**Custom Villager Professions**](https://github.com/creoii/Custom/wiki/Custom-Villager-Professions)
  * [![Villager](https://cdn.discordapp.com/emojis/930243114235465728.png?size=20) **Custom Villager Types**](https://github.com/creoii/Custom/wiki/Custom-Villager-Types)
+ * [**Custom Instruments**](https://github.com/creoii/Custom/wiki)
+ * [**Custom Damage Sources**](https://github.com/creoii/Custom/wiki)
+ * [**Custom Banner Patterns**](https://github.com/creoii/Custom/wiki)
+ * [**Custom Potions**](https://github.com/creoii/Custom/wiki)
 
 **Event System**
  * [**Events**](https://github.com/creoii/Custom/wiki/Events)
