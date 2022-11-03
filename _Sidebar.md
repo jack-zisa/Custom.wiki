@@ -24,6 +24,7 @@
 
 **References**
  * [**Tag List**](https://github.com/creoii/Custom/wiki/New-Tags)
+ * [**Constants**](https://github.com/creoii/Custom/wiki)
  * [**Block Ids**](https://github.com/creoii/Custom/wiki)
  * [**Item Ids**](https://github.com/creoii/Custom/wiki)
  * [**Enchantment Ids**](https://github.com/creoii/Custom/wiki)
