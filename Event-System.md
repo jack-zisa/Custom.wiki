@@ -152,12 +152,14 @@ Go to the [Event Effects](https://github.com/creoii/Custom/wiki/Event-Effects) p
 
 **generate_structure:** generates the specified structure
 
-**increment_stat:** generates the specified structure
+**increment_stat:** increments the specified stat
 
-**play_sound:** generates the specified structure
+**play_sound:** plays the specified sound at the specified volume and pitch
 
-**spawn_particle:** generates the specified structure
+**spawn_particle:** spawns the specified particle a certain number of times
 
-**enchant_item:** generates the specified structure
+**enchant_item:** enchants the specified item
 
-**complete_advancement:** generates the specified structure
+**complete_advancement:** completes the specified advancement
+
+**trigger_criterion:** triggers the specified criterion
