@@ -15,10 +15,10 @@
  * [**Custom Banner Patterns**](https://github.com/creoii/Custom/wiki)
  * [**Custom Potions**](https://github.com/creoii/Custom/wiki)
 
-**Event System**
- * [**Events**](https://github.com/creoii/Custom/wiki/Events)
- * [**Conditions**](https://github.com/creoii/Custom/wiki/Event-Conditions)
- * [**Effects**](https://github.com/creoii/Custom/wiki/Event-Effects)
+**Event System (Currently being updated)**
+ * [**~~Events~~**](https://github.com/creoii/Custom/wiki/Events)
+ * [**~~Conditions~~**](https://github.com/creoii/Custom/wiki/Event-Conditions)
+ * [**~~Effects~~**](https://github.com/creoii/Custom/wiki/Event-Effects)
  * [**Global Events**](https://github.com/creoii/Custom/wiki/Global-Events)
 
 **Function System (Currently being updated)**
