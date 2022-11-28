@@ -1,4 +1,4 @@
-[**HOME**](https://github.com/creoii/Custom/wiki)
+[**Home**](https://github.com/creoii/Custom/wiki)
 
 **Custom Objects**
  * [![Dirt](https://cdn.discordapp.com/emojis/930242549208215562.png?size=20) **Custom Blocks**](https://github.com/creoii/Custom/wiki/Custom-Blocks)
